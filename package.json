@@ -44,7 +44,7 @@
     "miniflare": "5.20261104.0-beta",
     "tailwindcss": "^4.3.3",
     "vite": "npm:@voidzero-dev/vite-plus-core@1.5.0",
-    "vite-plus": "1.5.0",
+    "vite-plus": "1.5.1",
     "wrangler": "^4.149.0"
   },
   "overrides": {
